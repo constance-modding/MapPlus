@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" width="104" height="104">
+  <g stroke-linejoin="round" stroke-linecap="round"><g fill="#000" stroke="#000" stroke-width="9"><rect x="8" y="8" width="36" height="12" rx="3"/><polygon points="17,35 35,35 26,45"/></g><path d="M26 22 V36" fill="none" stroke="#000" stroke-width="15"/></g>
+  <g stroke-linejoin="round" stroke-linecap="round"><g fill="#FBEBD3" stroke="none"><rect x="8" y="8" width="36" height="12" rx="3"/><polygon points="17,35 35,35 26,45"/></g><path d="M26 22 V36" fill="none" stroke="#FBEBD3" stroke-width="6"/></g>
+  <g fill="#000" stroke="none" stroke-linejoin="round" stroke-linecap="round"><path d="M24 8 L28 14 L23 20" fill="none" stroke="#000" stroke-width="2.5"/></g>
+</svg>

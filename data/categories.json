@@ -1,0 +1,597 @@
+[
+ {
+  "id": "map-6103",
+  "parent": null,
+  "title": "Points of Interest",
+  "count": 122,
+  "icon": "/images/map-cat-icon/342.png.png"
+ },
+ {
+  "id": "map-6104",
+  "parent": "Points of Interest",
+  "title": "Boss",
+  "count": 16,
+  "icon": "/images/map-cat-icon/717.png.png"
+ },
+ {
+  "id": "map-6149",
+  "parent": "Points of Interest",
+  "title": "Combat Challenge",
+  "count": 6,
+  "icon": "/images/map-cat-icon/combat1.png.png"
+ },
+ {
+  "id": "map-6105",
+  "parent": "Points of Interest",
+  "title": "Elevator",
+  "count": 6,
+  "icon": "/images/map-cat-icon/637.png.png"
+ },
+ {
+  "id": "map-6168",
+  "parent": "Points of Interest",
+  "title": "Final Boss",
+  "count": 1,
+  "icon": "/images/map-cat-icon/FB.png.png"
+ },
+ {
+  "id": "map-6120",
+  "parent": "Points of Interest",
+  "title": "Locked Door",
+  "count": 31,
+  "icon": "/images/map-cat-icon/2111.png.png"
+ },
+ {
+  "id": "map-6106",
+  "parent": "Points of Interest",
+  "title": "Merchant",
+  "count": 2,
+  "icon": "/images/map-cat-icon/522.png.png"
+ },
+ {
+  "id": "map-6108",
+  "parent": "Points of Interest",
+  "title": "NPC",
+  "count": 15,
+  "icon": "/images/map-cat-icon/330.png.png"
+ },
+ {
+  "id": "map-6107",
+  "parent": "Points of Interest",
+  "title": "Milkshake",
+  "count": 8,
+  "icon": "/images/map-cat-icon/422.png.png"
+ },
+ {
+  "id": "map-6160",
+  "parent": "Points of Interest",
+  "title": "Objective",
+  "count": 9,
+  "icon": "/images/map-cat-icon/obj.png.png"
+ },
+ {
+  "id": "map-6158",
+  "parent": "Points of Interest",
+  "title": "Puzzle",
+  "count": 10,
+  "icon": "/images/map-cat-icon/puzzle1.png.png"
+ },
+ {
+  "id": "map-6109",
+  "parent": "Points of Interest",
+  "title": "Shrine",
+  "count": 15,
+  "icon": "/images/map-cat-icon/218.png.png"
+ },
+ {
+  "id": "map-6145",
+  "parent": "Points of Interest",
+  "title": "Void",
+  "count": 3,
+  "icon": "/images/map-cat-icon/void__1_.png.png"
+ },
+ {
+  "id": "map-6121",
+  "parent": null,
+  "title": "Collectibles",
+  "count": 148,
+  "icon": "/images/map-cat-icon/bag9.png.png"
+ },
+ {
+  "id": "map-6133",
+  "parent": "Collectibles",
+  "title": "Eraser",
+  "count": 5,
+  "icon": "/images/map-cat-icon/2215.png.png"
+ },
+ {
+  "id": "map-6129",
+  "parent": "Collectibles",
+  "title": "Glimmer",
+  "count": 71,
+  "icon": "/images/map-cat-icon/bag10.png.png"
+ },
+ {
+  "id": "map-6131",
+  "parent": "Collectibles",
+  "title": "Heart Piece",
+  "count": 9,
+  "icon": "/images/map-cat-icon/239.png.png"
+ },
+ {
+  "id": "map-6130",
+  "parent": "Collectibles",
+  "title": "Lightstone",
+  "count": 41,
+  "icon": "/images/map-cat-icon/2416.png.png"
+ },
+ {
+  "id": "map-6132",
+  "parent": "Collectibles",
+  "title": "Paint Flask",
+  "count": 12,
+  "icon": "/images/map-cat-icon/268.png.png"
+ },
+ {
+  "id": "map-6134",
+  "parent": "Collectibles",
+  "title": "Snapshot",
+  "count": 2,
+  "icon": "/images/map-cat-icon/tex_Journal_Icons.png.png"
+ },
+ {
+  "id": "map-6161",
+  "parent": "Collectibles",
+  "title": "Snapshot Pack",
+  "count": 4,
+  "icon": "/images/map-cat-icon/snappack.png.png"
+ },
+ {
+  "id": "map-6135",
+  "parent": "Collectibles",
+  "title": "Tear",
+  "count": 4,
+  "icon": "/images/map-cat-icon/94.png.png"
+ },
+ {
+  "id": "map-6154",
+  "parent": null,
+  "title": "Key Items",
+  "count": 7,
+  "icon": "/images/map-cat-icon/keyitems.png.png"
+ },
+ {
+  "id": "map-6166",
+  "parent": "Key Items",
+  "title": "Architect's Blueprint",
+  "count": 1,
+  "icon": "/images/map-cat-icon/keyitems1.png.png"
+ },
+ {
+  "id": "map-6157",
+  "parent": "Key Items",
+  "title": "Camera",
+  "count": 1,
+  "icon": "/images/map-cat-icon/camera.png.png"
+ },
+ {
+  "id": "map-6156",
+  "parent": "Key Items",
+  "title": "Health Vial",
+  "count": 2,
+  "icon": "/images/map-cat-icon/vial.png.png"
+ },
+ {
+  "id": "map-6152",
+  "parent": "Key Items",
+  "title": "Map",
+  "count": 1,
+  "icon": "/images/map-cat-icon/spr_menu_Map_Icon1.png.png"
+ },
+ {
+  "id": "map-6155",
+  "parent": "Key Items",
+  "title": "Map Icons",
+  "count": 1,
+  "icon": "/images/map-cat-icon/bag11.png.png"
+ },
+ {
+  "id": "map-6147",
+  "parent": "Key Items",
+  "title": "The Paintbrush",
+  "count": 1,
+  "icon": "/images/map-cat-icon/brush.png.png"
+ },
+ {
+  "id": "map-6110",
+  "parent": null,
+  "title": "Brush Techniques",
+  "count": 8,
+  "icon": "/images/map-cat-icon/191.png.png"
+ },
+ {
+  "id": "map-6111",
+  "parent": "Brush Techniques",
+  "title": "Paint Dive (Dash)",
+  "count": 1,
+  "icon": "/images/map-cat-icon/172.png.png"
+ },
+ {
+  "id": "map-6112",
+  "parent": "Brush Techniques",
+  "title": "Paint Stab",
+  "count": 1,
+  "icon": "/images/map-cat-icon/118.png.png"
+ },
+ {
+  "id": "map-6113",
+  "parent": "Brush Techniques",
+  "title": "Paint Stroke",
+  "count": 1,
+  "icon": "/images/map-cat-icon/164.png.png"
+ },
+ {
+  "id": "map-6114",
+  "parent": "Brush Techniques",
+  "title": "Wall Dive (Wall Jump)",
+  "count": 1,
+  "icon": "/images/map-cat-icon/103.png.png"
+ },
+ {
+  "id": "map-6116",
+  "parent": "Brush Techniques",
+  "title": "Paint Clone",
+  "count": 1,
+  "icon": "/images/map-cat-icon/151.png.png"
+ },
+ {
+  "id": "map-6117",
+  "parent": "Brush Techniques",
+  "title": "Plunge (Pogo Jump)",
+  "count": 1,
+  "icon": "/images/map-cat-icon/125.png.png"
+ },
+ {
+  "id": "map-6118",
+  "parent": "Brush Techniques",
+  "title": "Somersault (Double Jump)",
+  "count": 1,
+  "icon": "/images/map-cat-icon/133.png.png"
+ },
+ {
+  "id": "map-6119",
+  "parent": "Brush Techniques",
+  "title": "Visage of Hope",
+  "count": 1,
+  "icon": "/images/map-cat-icon/142.png.png"
+ },
+ {
+  "id": "map-6082",
+  "parent": null,
+  "title": "Inspirations",
+  "count": 16,
+  "icon": "/images/map-cat-icon/182.png.png"
+ },
+ {
+  "id": "map-6089",
+  "parent": "Inspirations",
+  "title": "Copycat",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Inspiration_copycat_icon.png.png"
+ },
+ {
+  "id": "map-6094",
+  "parent": "Inspirations",
+  "title": "Dark Embrace",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Inspiration_dark_embrace_icon.png.png"
+ },
+ {
+  "id": "map-6097",
+  "parent": "Inspirations",
+  "title": "Dark Revival",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Inspiration_dark_revival_icon.png.png"
+ },
+ {
+  "id": "map-6102",
+  "parent": "Inspirations",
+  "title": "Extra Beat",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Inspiration_Extra_beat_icon.png.png"
+ },
+ {
+  "id": "map-6088",
+  "parent": "Inspirations",
+  "title": "Lifeline",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Inspiration_Lifeline_icon.png.png"
+ },
+ {
+  "id": "map-6170",
+  "parent": "Inspirations",
+  "title": "Master Spear",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Inspiration_master_spear_icon.png.png"
+ },
+ {
+  "id": "map-6101",
+  "parent": "Inspirations",
+  "title": "Milkshake Remix",
+  "count": 1,
+  "icon": "/images/map-cat-icon/test.png.png"
+ },
+ {
+  "id": "map-6100",
+  "parent": "Inspirations",
+  "title": "Paint Conductor",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Inspiration_Paint_conductor_icon.png.png"
+ },
+ {
+  "id": "map-6083",
+  "parent": "Inspirations",
+  "title": "Paint Overload",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Inspiration_Paint_overload_icon.png.png"
+ },
+ {
+  "id": "map-6096",
+  "parent": "Inspirations",
+  "title": "Potent Potion",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Inspiration_Potent_potion_icon.png.png"
+ },
+ {
+  "id": "map-6090",
+  "parent": "Inspirations",
+  "title": "Precision Brush",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Inspiration_precision_brush_icon.png.png"
+ },
+ {
+  "id": "map-6095",
+  "parent": "Inspirations",
+  "title": "Ripple Effect",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Inspiration_Ripple_effect_icon.png.png"
+ },
+ {
+  "id": "map-6087",
+  "parent": "Inspirations",
+  "title": "Saw Jump",
+  "count": 1,
+  "icon": "/images/map-cat-icon/saw1.png.png"
+ },
+ {
+  "id": "map-6091",
+  "parent": "Inspirations",
+  "title": "Tax Refund",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Inspiration_tax_refund_icon.png.png"
+ },
+ {
+  "id": "map-6092",
+  "parent": "Inspirations",
+  "title": "Warrior Pose",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Inspiration_warrior_Pose_icon.png.png"
+ },
+ {
+  "id": "map-6098",
+  "parent": "Inspirations",
+  "title": "Whiplash",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Inspiration_Whiplash_icon.png.png"
+ },
+ {
+  "id": "map-6136",
+  "parent": null,
+  "title": "Quest Items",
+  "count": 17,
+  "icon": "/images/map-cat-icon/333.png.png"
+ },
+ {
+  "id": "map-6137",
+  "parent": "Quest Items",
+  "title": "Cousin",
+  "count": 4,
+  "icon": "/images/map-cat-icon/3210.png.png"
+ },
+ {
+  "id": "map-6138",
+  "parent": "Quest Items",
+  "title": "Ghost",
+  "count": 4,
+  "icon": "/images/map-cat-icon/3110.png.png"
+ },
+ {
+  "id": "map-6139",
+  "parent": "Quest Items",
+  "title": "Lupin",
+  "count": 4,
+  "icon": "/images/map-cat-icon/lup.png.png"
+ },
+ {
+  "id": "map-6169",
+  "parent": "Quest Items",
+  "title": "Power Line",
+  "count": 4,
+  "icon": "/images/map-cat-icon/WarningSign.png.png"
+ },
+ {
+  "id": "map-6171",
+  "parent": "Quest Items",
+  "title": "Unstable Bubble",
+  "count": 1,
+  "icon": "/images/map-cat-icon/Bubble.png.png"
+ },
+ {
+  "id": "map-6122",
+  "parent": null,
+  "title": "Favours",
+  "count": 6,
+  "icon": "/images/map-cat-icon/259.png.png"
+ },
+ {
+  "id": "map-6123",
+  "parent": "Favours",
+  "title": "Family Business",
+  "count": 1,
+  "icon": "/images/map-cat-icon/2510.png.png"
+ },
+ {
+  "id": "map-6124",
+  "parent": "Favours",
+  "title": "A Phone Call Away",
+  "count": 1,
+  "icon": "/images/map-cat-icon/2511.png.png"
+ },
+ {
+  "id": "map-6125",
+  "parent": "Favours",
+  "title": "Bubble Trouble",
+  "count": 1,
+  "icon": "/images/map-cat-icon/2512.png.png"
+ },
+ {
+  "id": "map-6126",
+  "parent": "Favours",
+  "title": "Spin, Spin, Spin",
+  "count": 1,
+  "icon": "/images/map-cat-icon/2513.png.png"
+ },
+ {
+  "id": "map-6127",
+  "parent": "Favours",
+  "title": "Ghostly Whispers",
+  "count": 1,
+  "icon": "/images/map-cat-icon/2514.png.png"
+ },
+ {
+  "id": "map-6128",
+  "parent": "Favours",
+  "title": "Pawprints",
+  "count": 1,
+  "icon": "/images/map-cat-icon/2515.png.png"
+ },
+ {
+  "id": "map-6086",
+  "parent": null,
+  "title": "Traversal",
+  "count": 91,
+  "icon": "/images/map-cat-icon/gap11.png.png"
+ },
+ {
+  "id": "map-6141",
+  "parent": "Traversal",
+  "title": "Breakable Floor",
+  "count": 6,
+  "icon": "/images/map-cat-icon/floor.png.png"
+ },
+ {
+  "id": "map-6140",
+  "parent": "Traversal",
+  "title": "Breakable Wall",
+  "count": 14,
+  "icon": "/images/map-cat-icon/wall.png.png"
+ },
+ {
+  "id": "map-6085",
+  "parent": "Traversal",
+  "title": "Corruption Barrier",
+  "count": 3,
+  "icon": "/images/map-cat-icon/elec.png.png"
+ },
+ {
+  "id": "map-6099",
+  "parent": "Traversal",
+  "title": "Double Jump",
+  "count": 4,
+  "icon": "/images/map-cat-icon/dubbo1.png.png"
+ },
+ {
+  "id": "map-6144",
+  "parent": "Traversal",
+  "title": "Hidden Path",
+  "count": 16,
+  "icon": "/images/map-cat-icon/hidden1.png.png"
+ },
+ {
+  "id": "map-6148",
+  "parent": "Traversal",
+  "title": "Lever",
+  "count": 26,
+  "icon": "/images/map-cat-icon/spr_slice_LightningArrow.png.png"
+ },
+ {
+  "id": "map-6153",
+  "parent": "Traversal",
+  "title": "Paint Dive Gap",
+  "count": 7,
+  "icon": "/images/map-cat-icon/gap1.png.png"
+ },
+ {
+  "id": "map-6142",
+  "parent": "Traversal",
+  "title": "Pogo Jump",
+  "count": 2,
+  "icon": "/images/map-cat-icon/pogo__1_.png.png"
+ },
+ {
+  "id": "map-6143",
+  "parent": "Traversal",
+  "title": "Hook Point",
+  "count": 7,
+  "icon": "/images/map-cat-icon/hook.png.png"
+ },
+ {
+  "id": "map-6115",
+  "parent": "Traversal",
+  "title": "Wall Jump",
+  "count": 6,
+  "icon": "/images/map-cat-icon/wall_jump1.png.png"
+ },
+ {
+  "id": "map-6093",
+  "parent": null,
+  "title": "Misc.",
+  "count": 19,
+  "icon": "/images/map-cat-icon/spr_MapPlayerMarker1.png.png"
+ },
+ {
+  "id": "map-6167",
+  "parent": "Misc.",
+  "title": "Achievement",
+  "count": 3,
+  "icon": "/images/map-cat-icon/ach.png.png"
+ },
+ {
+  "id": "map-6146",
+  "parent": "Misc.",
+  "title": "Starting Location",
+  "count": 1,
+  "icon": "/images/map-cat-icon/spr_MapPlayerMarker.png.png"
+ },
+ {
+  "id": "map-6159",
+  "parent": "Misc.",
+  "title": "Misc.",
+  "count": 15,
+  "icon": "/images/map-cat-icon/notes5.png.png"
+ },
+ {
+  "id": "map-6150",
+  "parent": null,
+  "title": "Notes for Josh!",
+  "count": 0,
+  "icon": "/images/map-cat-icon/notes3.png.png"
+ },
+ {
+  "id": "map-6084",
+  "parent": null,
+  "title": "",
+  "count": 0,
+  "icon": null
+ }
+]

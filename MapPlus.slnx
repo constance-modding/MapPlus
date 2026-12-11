@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/MapPlus/MapPlus.csproj" />
+  <Project Path="tools/LevelScanner/LevelScanner.csproj" />
+  <Project Path="tools/MapDataBuilder/MapDataBuilder.csproj" />
+  <Project Path="tests/LevelScanner.Tests/LevelScanner.Tests.csproj" />
+  <Project Path="tests/MapDataBuilder.Tests/MapDataBuilder.Tests.csproj" />
+</Solution>

@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+TestResults/
+artifacts/
+node_modules/
+Directory.Build.local.props
+CLAUDE.md
+.claude/
+AGENTS.md

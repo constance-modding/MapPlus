@@ -1,0 +1,75 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>MapPlus</AssemblyName>
+    <RootNamespace>MapPlus</RootNamespace>
+    <ConstanceModId>net.itsthesky.ConstanceMapPlus</ConstanceModId>
+    <ConstanceManifestPath>$(MSBuildThisFileDirectory)..\..\manifest.json</ConstanceManifestPath>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ConstanceKit" Version="0.2.*" ExcludeAssets="runtime" />
+    <PackageReference Include="BepInEx.Core" Version="5.4.21" ExcludeAssets="runtime" PrivateAssets="all" />
+    <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.*" PrivateAssets="all" />
+    <PackageReference Include="Constance.GameLibs" Version="1.1.3" ExcludeAssets="runtime" PrivateAssets="all" Condition="'$(_ConstanceHasLocalGame)' != 'true'" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(_ConstanceHasLocalGame)' == 'true'">
+    <Reference Include="Constance.Characters.Player">
+      <HintPath>$(ConstancePath)\CONSTANCE_Data\Managed\Constance.Characters.Player.dll</HintPath>
+      <Private>false</Private>
+      <Publicize>true</Publicize>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>$(ConstancePath)\CONSTANCE_Data\Managed\Unity.InputSystem.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>$(ConstancePath)\CONSTANCE_Data\Managed\UnityEngine.UIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>$(ConstancePath)\CONSTANCE_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>$(ConstancePath)\CONSTANCE_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>$(ConstancePath)\CONSTANCE_Data\Managed\Newtonsoft.Json.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\markers.json" LogicalName="MapPlus.markers.json" />
+    <EmbeddedResource Include="Resources\native-content.json" LogicalName="MapPlus.native-content.json" />
+    <EmbeddedResource Include="Resources\icons\*.png" LogicalName="MapPlus.icons.%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <_ConstanceDeployEnabled Condition="'$(Configuration)' == 'Debug' And '$(ConstanceModId)' != '' And Exists('$(ConstancePath)\CONSTANCE_Data\Managed\Leo.Scripts.dll')">true</_ConstanceDeployEnabled>
+  </PropertyGroup>
+
+  <Target Name="ConstanceDeployMod" AfterTargets="Build" Condition="'$(_ConstanceDeployEnabled)' == 'true'">
+    <PropertyGroup>
+      <ConstancePluginDir>$(ConstancePath)\BepInEx\plugins\$(ConstanceModId)</ConstancePluginDir>
+      <ConstanceRepoRoot>$(MSBuildThisFileDirectory)..\..</ConstanceRepoRoot>
+    </PropertyGroup>
+    <ItemGroup>
+      <ConstanceAssetFile Include="$(ConstanceRepoRoot)\assets\icons\mapplus.png" />
+      <ConstanceLangFile Include="$(ConstanceRepoRoot)\lang\**\*.json" />
+    </ItemGroup>
+    <MakeDir Directories="$(ConstancePluginDir)\plugins" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ConstancePluginDir)\plugins" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="$(ConstanceManifestPath)" DestinationFolder="$(ConstancePluginDir)" SkipUnchangedFiles="true" Condition="Exists('$(ConstanceManifestPath)')" />
+    <Copy SourceFiles="$(ConstanceRepoRoot)\icon.png" DestinationFolder="$(ConstancePluginDir)" SkipUnchangedFiles="true" Condition="Exists('$(ConstanceRepoRoot)\icon.png')" />
+    <Copy SourceFiles="@(ConstanceAssetFile)" DestinationFolder="$(ConstancePluginDir)\assets\icons" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(ConstanceLangFile)" DestinationFolder="$(ConstancePluginDir)\lang" SkipUnchangedFiles="true" Condition="Exists('$(ConstanceRepoRoot)\lang')" />
+    <Message Importance="high" Text="MapPlus deploy: $(TargetFileName) -> $(ConstancePluginDir)" />
+  </Target>
+
+</Project>
