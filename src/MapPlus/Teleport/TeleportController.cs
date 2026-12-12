@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using Constance;
 using ConstanceKit;
@@ -10,8 +11,34 @@ namespace MapPlus.Teleport;
 internal sealed class TeleportController : MonoBehaviour
 {
     private const float CloseTimeoutSeconds = 5f;
+    private const string VoidGlimpseLevel = "Prod_Void_Glimpse";
 
     private bool _busy;
+
+    internal static TeleportController? Instance { get; private set; }
+
+    private void Awake()
+    {
+        Instance = this;
+    }
+
+    private void OnDestroy()
+    {
+        if (Instance == this)
+        {
+            Instance = null;
+        }
+    }
+
+    internal bool TryStart(CConUiPanel_Journal journal, IConPlayerEntity player, Func<IConPlayerEntity, bool> begin)
+    {
+        if (_busy)
+        {
+            return false;
+        }
+        StartCoroutine(Execute(journal, player, begin));
+        return true;
+    }
 
     private void Update()
     {
@@ -62,10 +89,10 @@ internal sealed class TeleportController : MonoBehaviour
         {
             MapPlusPlugin.Log.Debug($"Teleport to {destination} ({level.LevelInfo.Id})");
         }
-        StartCoroutine(Execute(screen.Journal, player, destination));
+        StartCoroutine(Execute(screen.Journal, player, p => p.Level.InitTransition(destination, null, false, true)));
     }
 
-    private IEnumerator Execute(CConUiPanel_Journal journal, IConPlayerEntity player, ConCheckPointId destination)
+    private IEnumerator Execute(CConUiPanel_Journal journal, IConPlayerEntity player, Func<IConPlayerEntity, bool> begin)
     {
         _busy = true;
         try
@@ -84,7 +111,7 @@ internal sealed class TeleportController : MonoBehaviour
                 ToastOverlay.Show(Localization.Get(MapPlusPlugin.Plugin.Guid, ModStrings.TeleportBlocked));
                 yield break;
             }
-            if (!player.Level.InitTransition(destination, null, false, true))
+            if (!begin(player))
             {
                 ToastOverlay.Show(Localization.Get(MapPlusPlugin.Plugin.Guid, ModStrings.TeleportFailed));
             }
@@ -100,7 +127,7 @@ internal sealed class TeleportController : MonoBehaviour
         return !registry.UiPanelManager.IsPanelOpened(journal) && registry.GameState.Gameplay && IsPlayerFree(registry, player);
     }
 
-    private static bool IsPlayerFree(IConSceneRegistry registry, IConPlayerEntity player)
+    internal static bool IsPlayerFree(IConSceneRegistry registry, IConPlayerEntity player)
     {
         if (!player.Destruction.Alive || player.Transitioning || player.IsTransitioningOut)
         {
@@ -110,7 +137,7 @@ internal sealed class TeleportController : MonoBehaviour
         {
             return false;
         }
-        if (!registry.GameState.Gameplay || player.Level.Current.FlashbackLevel)
+        if (!registry.GameState.Gameplay || player.Level.Current.FlashbackLevel || player.Level.Current.StringValue == VoidGlimpseLevel)
         {
             return false;
         }

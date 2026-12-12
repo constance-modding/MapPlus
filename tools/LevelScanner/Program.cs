@@ -1,9 +1,15 @@
 ﻿using System.Diagnostics;
 using LevelScanner;
 
+if (args.Length >= 2 && args[0] == "--list-levels")
+{
+    return LevelLister.Run(args[1], args.Length > 2 ? args[2] : "levels.json");
+}
+
 if (args.Length == 0 || args[0] is "-h" or "--help")
 {
     Console.WriteLine("usage: LevelScanner <gameDir> [outputJson]");
+    Console.WriteLine("       LevelScanner --list-levels <gameDir> [outputJson]");
     return args.Length == 0 ? 1 : 0;
 }
 

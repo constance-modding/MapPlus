@@ -8,6 +8,7 @@ public static class ModStrings
     public const string CategoryGroups = "category.groups";
     public const string CategoryTeleport = "category.teleport";
     public const string CategoryDeveloper = "category.developer";
+    public const string CategoryExplorer = "category.explorer";
 
     public const string ShowMarkers = "setting.showMarkers";
     public const string MarkerVisibility = "setting.markerVisibility";
@@ -28,6 +29,7 @@ public static class ModStrings
     public const string GroupMisc = "setting.group.misc";
     public const string TeleportMode = "setting.teleportMode";
     public const string DumpMapLayout = "setting.dumpMapLayout";
+    public const string ExplorerEnabled = "setting.explorer";
 
     public const string EnumDiscoveredRooms = "enum.discoveredRooms";
     public const string EnumEverywhere = "enum.everywhere";
@@ -55,6 +57,7 @@ public static class ModStrings
         lang.Add(CategoryGroups, "Groupes de marqueurs", "Marker groups");
         lang.Add(CategoryTeleport, "Téléportation", "Teleport");
         lang.Add(CategoryDeveloper, "Développeur", "Developer");
+        lang.Add(CategoryExplorer, "Explorateur", "Explorer");
 
         lang.Add(ShowMarkers, "Afficher les marqueurs", "Show markers");
         lang.Add(MarkerVisibility, "Visibilité des marqueurs", "Marker visibility");
@@ -74,6 +77,7 @@ public static class ModStrings
         lang.Add(GroupTraversal, "Traversée", "Traversal");
         lang.Add(GroupMisc, "Divers", "Misc");
         lang.Add(TeleportMode, "Téléportation depuis la carte", "Teleport from the map");
+        lang.Add(ExplorerEnabled, "Explorateur de niveaux hors carte (curiosité, peut affecter la sauvegarde)", "Off-map level explorer (curiosity only, may affect your save)");
         lang.Add(DumpMapLayout, "Dév : exporter la disposition de la carte", "Developer: dump map layout");
 
         lang.Add(EnumDiscoveredRooms, "salles découvertes", "discovered rooms");
@@ -95,5 +99,7 @@ public static class ModStrings
         lang.Add(TeleportNoTarget, "Aucune salle à cet endroit.", "No room at this position.");
         lang.Add(TeleportBlocked, "Téléportation impossible pour le moment.", "Teleport is not possible right now.");
         lang.Add(TeleportFailed, "Destination introuvable pour cette salle.", "No destination found for this room.");
+
+        Explorer.ExplorerStrings.Register(lang);
     }
 }

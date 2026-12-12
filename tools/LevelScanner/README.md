@@ -17,6 +17,12 @@ A full scan takes about 75 seconds. Rebuild the plugin afterwards.
 Environment variables: `ENTITY_DUMP=<file>` writes one line per extracted entity (kind, level, name,
 hierarchy); `CENSUS=<file>` writes a count of every script class found in the scenes.
 
+## Level inventory mode
+
+`dotnet run -c Release --project tools/LevelScanner -- --list-levels "<gameDir>" [outputJson]` writes every SConLevelInfo
+(flags, tags, transitions), every scene file (class census, checkpoint ids), the string references to level and checkpoint ids found in
+scenes and core assets, and the serialized files of `data.unity3d`. Used for the unreachable-level research.
+
 ## Output
 
 - `entries`: completion entries (`levelId`, `persistenceId`, `category`, `kind`, `name`, `x`, `y`,

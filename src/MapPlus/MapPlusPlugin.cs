@@ -3,6 +3,7 @@ using ConstanceKit;
 using ConstanceKit.Core;
 using MapPlus.Calibration;
 using MapPlus.Counters;
+using MapPlus.Explorer;
 using MapPlus.Legend;
 using MapPlus.Markers;
 using MapPlus.Markers.Native;
@@ -19,7 +20,7 @@ public sealed class MapPlusPlugin : BaseUnityPlugin
     {
         public const string Guid = "net.itsthesky.ConstanceMapPlus";
         public const string Name = "Map+";
-        public const string Version = "0.1.0";
+        public const string Version = "0.1.1";
     }
 
     internal static ModLog Log { get; } = ModLog.For(Plugin.Guid);
@@ -47,6 +48,7 @@ public sealed class MapPlusPlugin : BaseUnityPlugin
         gameObject.AddComponent<ToastOverlay>();
         gameObject.AddComponent<RoomCounterOverlay>();
         gameObject.AddComponent<TeleportController>();
+        gameObject.AddComponent<ExplorerOverlay>();
 
         _harmony = new Harmony(Plugin.Guid);
         _harmony.PatchAll();

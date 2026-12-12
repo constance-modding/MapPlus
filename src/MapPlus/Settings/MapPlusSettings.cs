@@ -36,6 +36,9 @@ public static class MapPlusSettings
     [Setting(ModStrings.CategoryTeleport, ModStrings.TeleportMode)]
     public static TeleportMode TeleportMode { get; set; } = TeleportMode.DiscoveredRooms;
 
+    [Setting(ModStrings.CategoryExplorer, ModStrings.ExplorerEnabled)]
+    public static bool Explorer { get; set; } = false;
+
     [Setting(ModStrings.CategoryDeveloper, ModStrings.DumpMapLayout)]
     public static bool DumpMapLayout { get; set; } = false;
 

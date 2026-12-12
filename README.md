@@ -4,9 +4,6 @@ Adds collectible and point-of-interest markers to the journal map of Constance, 
 to a room straight from the map. Built on [ConstanceKit](https://github.com/constance-modding/ConstanceKit);
 all options live on the journal **Mods** page (French and English).
 
-> Status 0.1.0: the code is complete, but the marker data ships **empty** until the map layout has been
-> calibrated in game (see [Calibration](#calibration)). Without markers the mod only provides teleportation.
-
 ## Features
 
 - Markers for 70+ categories (bosses, shrines, glimmers, lightstones, levers, breakable walls, hidden
@@ -46,6 +43,7 @@ next to the completion percentage of each biome on the world map.
 | Reposition vanilla icons | on / off | on |
 | Visible groups (toggle grid, 2 columns, icon + name per cell) | Points of interest, Collectibles, Key items, Brush techniques, Inspirations, Quest items, Favours, Traversal, Misc | all on |
 | Teleport from the map | off / discovered rooms / anywhere | discovered rooms |
+| Explorer (off-map levels, curiosity only) | on / off | off |
 | Developer: dump map layout | on / off | off |
 
 ## Controls
@@ -64,6 +62,17 @@ The destination only considers map links currently shown, not one-way, and (in d
 
 Markers of a category whose vanilla icon exists (and was matched) follow the vanilla visibility rules:
 vanilla icons only show once the Map Icons item is collected.
+
+## Explorer
+
+Off by default (setting **Explorer**). When enabled, the micro map page shows an "Explorer" hint (bottom left) and opens a list of every level that is not drawn as its own room on the vanilla map:
+
+- Keyboard: `L`; gamepad: right stick click (R3); mouse: click the hint.
+- Up/down (or mouse wheel) to browse, confirm to select, cancel to go back. Each entry has a risk tag (Safe, Caution, Dangerous). Selecting one opens a confirmation with a warning.
+
+The list is built at runtime from the game's level infos: levels that are not visible on the map, are combined into another room, or have no map room. It currently contains the seven flashback scenes (Violin, Painting, Photoshop, Photoalbum, IntroCutscene, Cinematic, Credits), the Nemesis chase, the Void Glimpse, the Carnival tents and encore rooms (C90, C91, C93 to C96) and F03. Metadata (names, risks, notes) comes from an embedded table; unknown levels default to Caution.
+
+Visiting a level marks it as visited in the save and can change the completion percentage. Dangerous entries can softlock the game, restart the prologue or start the end credits. Save at a shrine first. Starting an Explorer warp is refused during flashbacks, the Void Glimpse, dialogue, boss fights, transitions and while dead.
 
 ## Calibration
 

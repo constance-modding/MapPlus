@@ -2,7 +2,7 @@
   "id": "net.itsthesky.ConstanceMapPlus",
   "name": "Map+",
   "author": "Sky",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Collectible and point-of-interest markers on the journal map, plus teleportation to discovered rooms.",
   "gameVersion": ">=1.1.0",
   "dependencies": {
